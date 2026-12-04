@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodaro — Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page">
+
+
+  <div class="auth-container">
+
+
+    <a class="nav-logo auth-logo" href="auth.html">Food<span>aro</span></a>
+
+
+    <!-- TAB SWITCHER -->
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="tabSignIn">Sign In</button>
+      <button class="auth-tab" id="tabSignUp">Sign Up</button>
+    </div>
+
+
+    <!-- SIGN IN FORM -->
+    <div class="auth-form" id="formSignIn">
+      <label>Email<input type="email" id="signInEmail" placeholder="email@example.com" /></label>
+      <label>Password<input type="password" id="signInPassword" placeholder="Your password" /></label>
+      <button class="auth-btn" id="doSignIn">Sign In</button>
+      <p class="auth-switch">Don't have an account? <a href="#" id="goSignUp">Sign Up</a></p>
+    </div>
+
+
+    <!-- SIGN UP FORM -->
+    <div class="auth-form" id="formSignUp" style="display:none;">
+      <label>Full Name<input type="text" id="signUpName" placeholder="Your full name" /></label>
+      <label>Email<input type="email" id="signUpEmail" placeholder="email@example.com" /></label>
+      <label>Phone<input type="tel" id="signUpPhone" placeholder="0912 345 6789" /></label>
+      <label>Password<input type="password" id="signUpPassword" placeholder="Create a password" /></label>
+      <label>Confirm Password<input type="password" id="signUpConfirm" placeholder="Repeat password" /></label>
+      <button class="auth-btn" id="doSignUp">Create Account</button>
+      <p class="auth-switch">Already have an account? <a href="#" id="goSignIn">Sign In</a></p>
+    </div>
+
+
+    <p class="auth-error" id="authError"></p>
+
+
+  </div>
+
+
+  <div class="toast" id="toast"></div>
+  <script src="auth.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
